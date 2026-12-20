@@ -24,16 +24,14 @@
         align-items: flex-start;
         gap: 36px;
       }
-      .intro img {
+      .pfp {
         width: 128px;
         height: 128px;
         flex-shrink: 0;
-        outline: 3px solid red;
+        background: url("favicon.png") center / contain no-repeat;
         mix-blend-mode: screen;
         user-select: none;
-        pointer-events: none;
         -webkit-user-select: none;
-        -webkit-user-drag: none;
       }
       .intro pre {
         margin: 0;
@@ -71,7 +69,7 @@
   </head>
   <body>
     <div class="intro">
-      <img src="favicon.png" alt="pfp" draggable="false">
+      <div class="pfp" role="img" aria-label="pfp"></div>
       <pre>
 haii i'm <strong>rei</strong>! <span class="dim">(online known as</span> astreio<span class="dim">)</span>
 i don't talk a lot cuz my brain is full of jelly
