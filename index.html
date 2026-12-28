@@ -158,5 +158,16 @@ welcome to my lil' corner of the interweb :]
 
 ~$ <span class="cursor">█</span></pre>
     </div>
+    <script>
+      const title = document.title;
+    
+      document.addEventListener("visibilitychange", () => {
+        if (document.hidden) {
+          document.title = "come back! ";
+        } else {
+          document.title = title;
+        }
+      });
+  </script>
   </body>
 </html>
