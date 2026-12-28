@@ -160,10 +160,11 @@ welcome to my lil' corner of the interweb :]
     </div>
     <script>
       const title = document.title;
-    
+      const messages = ["where did u go ;-; ", "miss u already! ", "hellooo? "];
+
       document.addEventListener("visibilitychange", () => {
         if (document.hidden) {
-          document.title = "where did u go ;-; ";
+          document.title = messages[Math.floor(Math.random() * messages.length)];
         } else {
           document.title = title;
         }
