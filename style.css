@@ -1,0 +1,132 @@
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('jetbrains.ttf') format('truetype');
+  font-weight: 100 800;
+}
+html {
+  cursor: crosshair;
+}
+::-webkit-scrollbar {
+  width: 16px;
+  height: 16px;
+}
+
+::-webkit-scrollbar-track {
+  background: conic-gradient(#3b2a4a 25%, #2a1b36 0 50%, #3b2a4a 0 75%, #2a1b36 0) 0 0 / 2px 2px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #a291b0;
+  box-shadow:
+    inset -1px -1px #1c1226,
+    inset 1px 1px #f5f0f2,
+    inset -2px -2px #6d5a7c,
+    inset 2px 2px #c9bcd3;
+}
+
+::-webkit-scrollbar-button:single-button {
+  display: block;
+  width: 16px;
+  height: 16px;
+  background-color: #a291b0;
+  background-repeat: no-repeat;
+  background-position: center;
+  box-shadow:
+    inset -1px -1px #1c1226,
+    inset 1px 1px #f5f0f2,
+    inset -2px -2px #6d5a7c,
+    inset 2px 2px #c9bcd3;
+}
+
+::-webkit-scrollbar-button:single-button:vertical:decrement {
+  background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='7' height='4'><path d='M0 4h7L3.5 0z' fill='%232a1b36'/></svg>");
+}
+
+::-webkit-scrollbar-button:single-button:vertical:increment {
+  background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='7' height='4'><path d='M0 0h7L3.5 4z' fill='%232a1b36'/></svg>");
+}
+
+::-webkit-scrollbar-button:single-button:active {
+  box-shadow: inset 1px 1px #1c1226, inset -1px -1px #f5f0f2;
+}
+
+::-webkit-scrollbar-corner {
+  background: #a291b0;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  html {
+    scrollbar-color: #a291b0 #2a1b36;
+  }
+}
+body {
+  background: #2a1b36;
+  color: #f5f0f2;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 18px;
+  max-width: 70ch;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+pre {
+  white-space: pre-wrap;
+  font-family: inherit;
+  font-size: inherit;
+}
+.intro {
+  display: flex;
+  align-items: flex-start;
+  gap: 36px;
+}
+.pfp {
+  width: 128px;
+  height: 128px;
+  flex-shrink: 0;
+  background: url("pfp.png") center / contain no-repeat;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.side {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex-shrink: 0;
+}
+.intro pre {
+  margin: 0;
+}
+strong {
+  color: #f6d98b;
+}
+.dim {
+  color: #a291b0;
+}
+.cursor {
+  color: #f5f0f2;
+  animation: blink 1s steps(1) infinite;
+}
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+a {
+  color: #f5f0f2;
+  text-decoration: underline;
+  text-decoration-color: #f6d98b;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 2px;
+}
+a:hover {
+  color: #f6d98b;
+}
+::selection {
+  background: #f6d98b;
+  color: #2a1b36;
+}
+@media (max-width: 600px) {
+  .intro {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
