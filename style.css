@@ -130,3 +130,6 @@ a:hover {
     gap: 20px;
   }
 }
+textarea {
+  resize: none;
+}
