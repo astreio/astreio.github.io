@@ -6,28 +6,60 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <style>
       html {
-        scrollbar-color: #f6d98b #1c1226;
-        scrollbar-width: auto;
         cursor: crosshair;
       }
-      
       ::-webkit-scrollbar {
         width: 16px;
-        background: #1c1226;
+        height: 16px;
       }
       
       ::-webkit-scrollbar-track {
-        background: #1c1226;
-        border-left: 2px solid #a291b0;
+        background: conic-gradient(#3b2a4a 25%, #2a1b36 0 50%, #3b2a4a 0 75%, #2a1b36 0) 0 0 / 2px 2px;
       }
       
       ::-webkit-scrollbar-thumb {
-        background: #f6d98b;
-        border: 2px solid #2a1b36;
+        background-color: #a291b0;
+        box-shadow:
+          inset -1px -1px #1c1226,
+          inset 1px 1px #f5f0f2,
+          inset -2px -2px #6d5a7c,
+          inset 2px 2px #c9bcd3;
       }
       
-      ::-webkit-scrollbar-thumb:hover {
-        background: #f5f0f2;
+      ::-webkit-scrollbar-button:single-button {
+        display: block;
+        width: 16px;
+        height: 16px;
+        background-color: #a291b0;
+        background-repeat: no-repeat;
+        background-position: center;
+        box-shadow:
+          inset -1px -1px #1c1226,
+          inset 1px 1px #f5f0f2,
+          inset -2px -2px #6d5a7c,
+          inset 2px 2px #c9bcd3;
+      }
+      
+      ::-webkit-scrollbar-button:single-button:vertical:decrement {
+        background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='7' height='4'><path d='M0 4h7L3.5 0z' fill='%232a1b36'/></svg>");
+      }
+      
+      ::-webkit-scrollbar-button:single-button:vertical:increment {
+        background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='7' height='4'><path d='M0 0h7L3.5 4z' fill='%232a1b36'/></svg>");
+      }
+      
+      ::-webkit-scrollbar-button:single-button:active {
+        box-shadow: inset 1px 1px #1c1226, inset -1px -1px #f5f0f2;
+      }
+      
+      ::-webkit-scrollbar-corner {
+        background: #a291b0;
+      }
+      
+      @supports not selector(::-webkit-scrollbar) {
+        html {
+          scrollbar-color: #a291b0 #2a1b36;
+        }
       }
       body {
         background: #2a1b36;
