@@ -155,6 +155,7 @@ i don't talk a lot cuz my brain is full of jelly
 <span class="dim">i lack social media sorry :P</span>
 
 welcome to my lil' corner of the interweb :]
+<span class="dim">u are visitor #</span> <span id="visits">??????</span>
 
 ~$ <span class="cursor">█</span></pre>
     </div>
@@ -169,6 +170,20 @@ welcome to my lil' corner of the interweb :]
           document.title = title;
         }
       });
+
+          const counter = document.getElementById("visits");
+    const key = "astreio-visits";
+    
+    const counted = localStorage.getItem("counted");
+    const url = "https://countapi.mileshilliard.com/api/v1/" + (counted ? "get/" : "hit/") + key;
+    
+    fetch(url)
+      .then(r => r.json())
+      .then(d => {
+        counter.textContent = String(d.value).padStart(6, "0");
+        localStorage.setItem("counted", "1");
+      })
+      .catch(() => { counter.textContent = "??????"; });
   </script>
   </body>
 </html>
