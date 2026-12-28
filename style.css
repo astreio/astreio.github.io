@@ -132,4 +132,5 @@ a:hover {
 }
 textarea {
   resize: none;
+  word-break: break-all;
 }
